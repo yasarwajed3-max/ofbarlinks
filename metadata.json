@@ -1,0 +1,6 @@
+{
+  "name": "Monolith — وبسایت شخصی و لینک‌ها",
+  "description": "وبسایت شخصی مونوکروم سیاه و سفید با انیمیشن‌های سه‌بعدی اسکرول‌محور برای معرفی و نمایش لینک شبکه‌های اجتماعی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
